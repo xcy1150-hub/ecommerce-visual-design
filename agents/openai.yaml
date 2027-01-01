@@ -1,0 +1,4 @@
+interface:
+  display_name: "电商视觉设计"
+  short_description: "电商主图、详情、直播背景与贴片：按阶段执行，支持新建、续做与局部改稿"
+  default_prompt: "使用 $ecommerce-visual-design 根据本次任务和项目当前阶段制作或修改电商图片，沿用已确认规范，只读取并执行相关流程。"
